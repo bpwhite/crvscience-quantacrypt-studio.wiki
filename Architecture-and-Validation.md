@@ -27,6 +27,8 @@
 ## Preprints & Documentation
 - Preprint PDF: `Preprints/crv-science-public-apps-network.pdf`
 - Preprint PDF: `Preprints/quantacrypt-studio-quantum-circuits-pqc.pdf`
+- Doc: `docs/SCIENTIFIC_METHODS.md`
+- Doc: `docs/USER_GUIDE.md`
 
 ## Standard Build & Test
 ```bash
